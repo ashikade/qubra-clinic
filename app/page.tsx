@@ -8,7 +8,7 @@ import { SiteHeader } from "./components/SiteHeader";
 
 const treatments = [
   ["Skin", "Hydrafacial", "Rebalance, replenish and reveal luminosity."],
-  ["Injectables", "Natural Contouring", "Precision-led Botox and dermal fillers."],
+  ["Injectables", "Natural Contouring", "Precision-led dermal fillers."],
   ["Hair", "PRP Restoration", "A science-backed approach to stronger hair."],
   ["Laser", "Skin Resurfacing", "Advanced correction with meticulous care."],
   ["Anti-aging", "Thread Lift", "Subtle lift. Beautifully considered."],
